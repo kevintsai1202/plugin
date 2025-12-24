@@ -1,0 +1,7 @@
+{
+  "silence_threshold": -40,
+  "min_silence_len": 500,
+  "keep_silence": 100,
+  "create_new_timeline": true,
+  "new_timeline_suffix": "_no_silence"
+}
